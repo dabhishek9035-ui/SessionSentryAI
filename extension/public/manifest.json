@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "SessionSentry",
+  "version": "0.1.0",
+  "description": "Review student portal activity, manage sessions and investigate security alerts.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA0aaP46VTZJ83/SVqgpBE7DgGpnx5Y+3iA36EE2KeUHz3bNirUxWs04x6QR9aeXAmXRIAlhRmZ6rAGMf0H1/Go5aRfbxM2okFGBZ61JIZURCyqBWSBWLGoNDsxS03Nj8GxGef4DnQignLsKEjRDkZeyT6cdxADhsygHEu9Ys7LIGjZ/xXGwIS0qoomS+HvBRmqkDdaUm9hG1qK3BTOfsjC0GchXCCvzXLIIdY1Hd5z7wn0sDzyaXOxr3mjoX+6a0xfg3eQVU5zyNWrR6kd8tojss4JD0r3FRKKNnn/RQJy90UYj6q9O812NjuHuy62Qx0UdzoX19NKkDooKuiHq3oBQIDAQAB",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "icons": {
+    "128": "icon.png"
+  },
+  "background": {
+    "service_worker": "worker.js",
+    "type": "module"
+  },
+  "permissions": [
+    "alarms",
+    "notifications",
+    "storage"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1/*"
+  ]
+}
